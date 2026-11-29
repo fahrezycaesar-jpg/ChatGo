@@ -1,8 +1,5 @@
 {
-  "functions": [
-    {
-      "source": "functions",
-      "codebase": "default"
-    }
-  ]
+  "functions": {
+    "source": "functions"
+  }
 }
